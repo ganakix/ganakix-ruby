@@ -7,7 +7,13 @@ Gem::Specification.new do |s|
   s.license = "MIT"
   s.authors = ["Ganakix"]
   # MIT, Copyright (c) 2026 Ganakix: see LICENSE.
-  s.files = Dir["lib/**/*.rb"] + ["README.md", "LICENSE"]
+  s.homepage = "https://ganakix.com"
+  s.files = Dir["lib/**/*.rb"] + ["README.md", "LICENSE", "CHANGELOG.md"]
   s.required_ruby_version = ">= 3.1"
-  s.metadata = { "allowed_push_host" => "https://rubygems.org" }
+  s.metadata = {
+    "allowed_push_host" => "https://rubygems.org",
+    "homepage_uri" => "https://ganakix.com",
+    "source_code_uri" => "https://github.com/ganakix/ganakix-ruby",
+    "changelog_uri" => "https://github.com/ganakix/ganakix-ruby/blob/main/CHANGELOG.md"
+  }
 end
