@@ -5,6 +5,16 @@ standard library only (net/http, json). Ruby 3.1+.
 
 > Preview release, version 0.1.0.
 
+## Install
+
+From GitHub, until the gem is on RubyGems. In your Gemfile:
+
+```ruby
+gem "ganakix", git: "https://github.com/ganakix/ganakix-ruby"
+```
+
+Then `bundle install`.
+
 ## Quickstart
 
 ```ruby
