@@ -9,6 +9,5 @@ Gem::Specification.new do |s|
   # MIT, Copyright (c) 2026 Ganakix: see LICENSE.
   s.files = Dir["lib/**/*.rb"] + ["README.md", "LICENSE"]
   s.required_ruby_version = ">= 3.1"
-  # Draft: nothing is pushed to RubyGems until the owner approves.
-  s.metadata = { "allowed_push_host" => "https://example.invalid" }
+  s.metadata = { "allowed_push_host" => "https://rubygems.org" }
 end
