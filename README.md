@@ -7,13 +7,23 @@ standard library only (net/http, json). Ruby 3.1+.
 
 ## Install
 
-From GitHub, until the gem is on RubyGems. In your Gemfile:
+From RubyGems ([ganakix](https://rubygems.org/gems/ganakix)):
+
+```sh
+gem install ganakix
+```
+
+Or in your Gemfile, then `bundle install`:
+
+```ruby
+gem "ganakix"
+```
+
+Or from GitHub, in your Gemfile:
 
 ```ruby
 gem "ganakix", git: "https://github.com/ganakix/ganakix-ruby"
 ```
-
-Then `bundle install`.
 
 ## Quickstart
 
