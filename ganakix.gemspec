@@ -2,7 +2,7 @@
 
 Gem::Specification.new do |s|
   s.name = "ganakix"
-  s.version = "0.1.0"
+  s.version = "0.1.1"
   s.summary = "A thin client for the Ganakix astrology API: one method per route."
   s.license = "MIT"
   s.authors = ["Ganakix"]

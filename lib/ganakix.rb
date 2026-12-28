@@ -9,7 +9,7 @@ require_relative "ganakix/operations"
 # standard library only.
 module Ganakix
   DEFAULT_BASE_URL = "https://api.ganakix.com/v1"
-  VERSION = "0.1.0"
+  VERSION = "0.1.1"
 
   # A reply that is not a success: the HTTP status, and the API's error code
   # and message when it sent them.

@@ -3,7 +3,9 @@
 A thin client for the Ganakix astrology API: one method per route, the
 standard library only (net/http, json). Ruby 3.1+.
 
-> Preview release, version 0.1.0.
+> Preview release, version 0.1.1.
+
+Get a free API key at https://ganakix.com. API reference: https://ganakix.com/docs/reference
 
 ## Install
 
